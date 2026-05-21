@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="RequestSystem.API/RequestSystem.API.csproj" />
+  <Project Path="RequestSystem.Business/RequestSystem.Business.csproj" />
+  <Project Path="RequestSystem.Core/RequestSystem.Core.csproj" />
+  <Project Path="RequestSystem.DataAccess/RequestSystem.DataAccess.csproj" />
+  <Project Path="RequestSystem.Entity/RequestSystem.Entity.csproj" />
+</Solution>
