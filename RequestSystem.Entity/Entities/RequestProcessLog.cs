@@ -2,7 +2,7 @@ using RequestSystem.Core.Enums;
 
 namespace RequestSystem.Entity.Entities
 {
-    public class RequestProcessLog
+    public class RequestProcessLog : BaseEntity
     {
         public int RequestId { get; set; }
         public Request? Request { get; set; }

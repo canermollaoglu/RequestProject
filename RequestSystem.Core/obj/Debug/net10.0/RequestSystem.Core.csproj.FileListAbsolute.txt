@@ -1,0 +1,12 @@
+C:\Users\ED\Desktop\RequestProject\RequestSystem.Core\bin\Debug\net10.0\RequestSystem.Core.deps.json
+C:\Users\ED\Desktop\RequestProject\RequestSystem.Core\bin\Debug\net10.0\RequestSystem.Core.dll
+C:\Users\ED\Desktop\RequestProject\RequestSystem.Core\bin\Debug\net10.0\RequestSystem.Core.pdb
+C:\Users\ED\Desktop\RequestProject\RequestSystem.Core\obj\Debug\net10.0\RequestSystem.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ED\Desktop\RequestProject\RequestSystem.Core\obj\Debug\net10.0\RequestSystem.Core.AssemblyInfoInputs.cache
+C:\Users\ED\Desktop\RequestProject\RequestSystem.Core\obj\Debug\net10.0\RequestSystem.Core.AssemblyInfo.cs
+C:\Users\ED\Desktop\RequestProject\RequestSystem.Core\obj\Debug\net10.0\RequestSystem.Core.csproj.CoreCompileInputs.cache
+C:\Users\ED\Desktop\RequestProject\RequestSystem.Core\obj\Debug\net10.0\RequestSystem.Core.sourcelink.json
+C:\Users\ED\Desktop\RequestProject\RequestSystem.Core\obj\Debug\net10.0\RequestSystem.Core.dll
+C:\Users\ED\Desktop\RequestProject\RequestSystem.Core\obj\Debug\net10.0\refint\RequestSystem.Core.dll
+C:\Users\ED\Desktop\RequestProject\RequestSystem.Core\obj\Debug\net10.0\RequestSystem.Core.pdb
+C:\Users\ED\Desktop\RequestProject\RequestSystem.Core\obj\Debug\net10.0\ref\RequestSystem.Core.dll

@@ -2,7 +2,7 @@ using RequestSystem.Core.Enums;
 
 namespace RequestSystem.Entity.Entities
 {
-    public class Request
+    public class Request: BaseEntity
     {
         public string? Title { get; set; }
         public string? Description { get; set; }

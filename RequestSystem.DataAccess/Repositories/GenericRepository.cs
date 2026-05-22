@@ -1,8 +1,8 @@
 using System.Linq.Expressions;
 using Microsoft.EntityFrameworkCore;
-using RequestSystem.Business.Interfaces;
 using RequestSystem.DataAccess.Context;
 using RequestSystem.Entity.Entities;
+using RequestSystem.Repositories.Abstract;
 
 namespace RequestSystem.DataAccess.Repositories
 {

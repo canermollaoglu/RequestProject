@@ -1,6 +1,6 @@
 using System.Linq.Expressions;
 
-namespace RequestSystem.Business.Interfaces
+namespace RequestSystem.Repositories.Abstract
 {
     public interface IGenericRepository<T> where T : class
     {
